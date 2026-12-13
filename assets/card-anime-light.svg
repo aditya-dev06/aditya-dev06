@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="444" height="168" viewBox="0 0 444 168" role="img" aria-label="Anime Club 3D — anime-club">
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+  <!-- Card Surface -->
+  <rect x="0.5" y="0.5" width="443" height="167" rx="12" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/>
+  <!-- Top Accent Hairline -->
+  <rect x="22" y="0.5" width="52" height="2.5" rx="1.25" fill="#C2410C"/>
+
+  <!-- Header Row: Emblem + Index + Status Pill -->
+  <g transform="translate(22, 20)">
+    <rect x="0" y="0" width="32" height="32" rx="7" fill="#FFEDD5" stroke="#C2410C" stroke-opacity="0.35" stroke-width="1"/>
+    <g transform="translate(16, 16)" stroke="#C2410C" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="0,-7.5 7,-3.5 7,3.5 0,7.5 -7,3.5 -7,-3.5"/><path d="M0 0 L0 7.5 M0 0 L7 -3.5 M0 0 L-7 -3.5"/>
+    </g>
+    <text x="44" y="13" class="mono" font-size="10" font-weight="600" fill="#64748B" letter-spacing="1.2">04 // anime-club</text>
+    <text x="44" y="30" class="sans" font-size="16" font-weight="700" fill="#0F172A" letter-spacing="-0.2">Anime Club 3D</text>
+  </g>
+
+  <!-- Right Status Pill -->
+  <g transform="translate(313, 22)">
+    <rect x="0" y="0" width="109" height="22" rx="5" fill="#FFEDD5" stroke="#C2410C" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="54.5" y="14.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#C2410C" letter-spacing="0.7">LIVE · 3D WEB</text>
+  </g>
+
+  <!-- Engineering Description -->
+  <text x="22" y="80" class="sans" font-size="12.8" fill="#475569">Cinematic scroll-driven software-rendered 3D event</text>
+  <text x="22" y="99" class="sans" font-size="12.8" fill="#475569">booking experience with live QR gate scanner.</text>
+
+  <!-- Hairline Separator -->
+  <line x1="22" y1="116" x2="422" y2="116" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Footer Row: Language + Tags + Arrow -->
+  <circle cx="26" cy="139" r="3.8" fill="#3178C6"/><text x="36" y="143" class="mono" font-size="11" font-weight="600" fill="#0F172A">TypeScript</text><rect x="114" y="128" width="72" height="20" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/><text x="121" y="141.5" class="mono" font-size="9.5" fill="#475569">3D Canvas</text><rect x="192" y="128" width="46" height="20" rx="4" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/><text x="200" y="141.5" class="mono" font-size="9.5" fill="#475569">Pages</text>
+  <text x="422" y="143" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#C2410C">EXPLORE →</text>
+</svg>

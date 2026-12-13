@@ -1,113 +1,64 @@
-<!-- HEADER -->
+<!-- ARCHITECTURAL KINETIC MASTHEAD -->
 <div align="center">
-  <img src="./header.svg" alt="Aditya Prakash – CSE Student | Data Science | AI/ML | DevOps" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Aditya Prakash — B.Tech CSE (Data Science) · AI/ML · DevOps" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
 </div>
 
-<br/>
+<!-- CLICKABLE ACTION BAR -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/aditya-prakash-36792a375"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/btn-linkedin-dark.svg" width="19.2%" /></picture></a>&nbsp;
+  <a href="mailto:adityaorinal@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img alt="Email Aditya Prakash" src="./assets/btn-email-dark.svg" width="27.8%" /></picture></a>&nbsp;
+  <a href="https://aditya-dev06.github.io/anime-club/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-demo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-demo-light.svg" /><img alt="Live 3D Web Demo" src="./assets/btn-demo-dark.svg" width="23.4%" /></picture></a>&nbsp;
+  <a href="https://github.com/aditya-dev06?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-edu-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-edu-light.svg" /><img alt="VIT Bhopal CSE Data Science" src="./assets/btn-edu-dark.svg" width="26.2%" /></picture></a>
+</p>
 
-<!-- SOCIAL BADGES ROW -->
+<!-- SELECTED BUILDS (CLICKABLE 2x2 BENTO GRID) -->
+<p align="center">
+  <a href="https://github.com/aditya-dev06/ai.companion"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-ai-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-ai-light.svg" /><img alt="Rem AI Companion — Autonomous AI Desktop Companion" src="./assets/card-ai-dark.svg" width="49.2%" /></picture></a>&nbsp;
+  <a href="https://github.com/aditya-dev06/project-gurdian"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-guardian-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-guardian-light.svg" /><img alt="Project Guardian — Habit Auditor & AI Speech Academy" src="./assets/card-guardian-dark.svg" width="49.2%" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/aditya-dev06/VITLIFE"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-vitlife-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-vitlife-light.svg" /><img alt="VIT Life Portal — Campus Lifestyle & Management Platform" src="./assets/card-vitlife-dark.svg" width="49.2%" /></picture></a>&nbsp;
+  <a href="https://github.com/aditya-dev06/anime-club"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-anime-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-anime-light.svg" /><img alt="Anime Club 3D — Scroll-Driven 3D Booking & Gate Scanner" src="./assets/card-anime-dark.svg" width="49.2%" /></picture></a>
+</p>
+
+<!-- LIVE REPO LANGUAGES (AUTO-SCANNED & RANKED BY USAGE) + CURRENT FOCUS -->
+<p align="center">
+  <a href="https://github.com/aditya-dev06?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-dev06&layout=compact&langs_count=8&exclude_repo=aditya-dev06&disable_animations=true&card_width=520&bg_color=11161f&border_color=253041&border_radius=12&title_color=e09f3e&text_color=e6edf3&custom_title=Languages%20Across%20All%20Repos" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-dev06&layout=compact&langs_count=8&exclude_repo=aditya-dev06&disable_animations=true&card_width=520&bg_color=f8fafc&border_color=d0d7de&border_radius=12&title_color=b45309&text_color=0f172a&custom_title=Languages%20Across%20All%20Repos" /><img alt="Languages Across All Repos Ranked by Usage" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-dev06&layout=compact&langs_count=8&exclude_repo=aditya-dev06&disable_animations=true&card_width=520&bg_color=11161f&border_color=253041&border_radius=12&title_color=e09f3e&text_color=e6edf3&custom_title=Languages%20Across%20All%20Repos" width="57.4%" /></picture></a>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/focus-light.svg" /><img alt="Current Focus & Student Track" src="./assets/focus-dark.svg" width="40.6%" /></picture>
+</p>
+
+<!-- ACTIVE LEARNING STACK & SEPARATE DATABASES SECTION -->
 <div align="center">
-  <a href="https://www.linkedin.com/in/aditya-prakash-36792a375"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
-  <a href="mailto:adityaorinal@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>&nbsp;
-  <a href="https://github.com/aditya-dev06"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img alt="Active Learning Stack & Databases (MongoDB, MySQL, SQLite)" src="./assets/stack-dark.svg" width="100%" />
+  </picture>
 </div>
 
-<br/>
-
-<!-- ABOUT ME -->
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="28"> &nbsp;About Me
-
-```yaml
-name: Aditya Prakash
-located_in: India
-education: B.Tech in CSE (Data Science Specialization)
-current_focus:
-  - "🧠 AI / Machine Learning"
-  - "📊 Data Science & Analytics"
-  - "⚙️ DevOps & Infrastructure Automation"
-strengths: ["Python", "C++", "Prompt Engineering", "Data Visualization"]
-currently_learning: ["Docker", "CI/CD Pipelines", "Neural Networks", "Distributed Training"]
-```
-
-<br/>
-
-<!-- TECH STACK -->
-## 📚 &nbsp;Tech Stack & Learning
-
-<details open>
-<summary><b>&nbsp;&nbsp;🐍 Languages & Core</b></summary>
-<br/>
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white"/>
-</p>
+<!-- INTERACTIVE CONTRIBUTION ACTIVITY DRAWER -->
+<details>
+  <summary><sub><b>Live Contribution Activity Graph (Auto-Updated Every 6 Hours)</b></sub></summary>
+  <br/>
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aditya-dev06/aditya-dev06/output/github-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aditya-dev06/aditya-dev06/output/github-snake.svg" />
+      <img alt="Live Contribution Activity Snake" src="https://raw.githubusercontent.com/aditya-dev06/aditya-dev06/output/github-snake-dark.svg" width="100%" />
+    </picture>
+  </div>
 </details>
 
-<details open>
-<summary><b>&nbsp;&nbsp;🧠 AI / ML & Data Science</b></summary>
-<br/>
-<p align="center">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=plotly&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-</p>
-</details>
-
-<details open>
-<summary><b>&nbsp;&nbsp;⚙️ DevOps & Tools</b></summary>
-<br/>
-<p align="center">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-</p>
-</details>
-
-<details open>
-<summary><b>&nbsp;&nbsp;🗄️ Databases & Storage</b></summary>
-<br/>
-<p align="center">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-</p>
-</details>
-
-<br/>
-
-<!-- TOP LANGUAGES -->
-## 📈 &nbsp;Most Used Languages
-
+<!-- SIGNATURE ARCHITECTURAL FOOTER -->
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-dev06&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9&langs_count=8" alt="Top Languages"/>
-</div>
-
-<br/>
-
-<!-- CONNECT -->
-## 🤝 &nbsp;Let's Connect
-
-<div align="center">
-  <p>
-    I'm always open to discussing <b>AI/ML research</b>, <b>data engineering</b>, and <b>DevOps best practices</b>!
-  </p>
-
-  <a href="mailto:adityaorinal@gmail.com"><img src="https://img.shields.io/badge/Drop_me_an_email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>&nbsp;
-  <a href="https://www.linkedin.com/in/aditya-prakash-36792a375"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-</div>
-
-<br/>
-
----
-
-<div align="center">
-  <sub>⭐ From <a href="https://github.com/aditya-dev06">aditya-dev06</a> — Built with passion & a lot of ☕</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="Aditya Prakash — Open for Collaboration" src="./assets/footer-dark.svg" width="100%" />
+  </picture>
 </div>

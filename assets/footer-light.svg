@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img" aria-label="Aditya Prakash Footer">
+  <defs>
+    <linearGradient id="foot-wave-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969DA" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#0969DA" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#B45309" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#1A7F37" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#1A7F37" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      @keyframes waveSlide {
+        from { stroke-dashoffset: 48; }
+        to { stroke-dashoffset: 0; }
+      }
+      .wline {
+        stroke-dasharray: 12 12;
+        animation: waveSlide 3.2s linear infinite;
+      }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="63" rx="12" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/>
+  <!-- Subtle animated architectural wave at top edge -->
+  <line x1="24" y1="12" x2="876" y2="12" stroke="url(#foot-wave-light)" stroke-width="1.4" class="wline"/>
+
+  <text x="24" y="42" class="mono" font-size="11" font-weight="600" fill="#0F172A">ADITYA PRAKASH</text>
+  <text x="150" y="42" class="mono" font-size="10.5" fill="#64748B">// CSE (DATA SCIENCE) · BUILT WITH PRECISION &amp; CURIOSITY</text>
+  <text x="876" y="42" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#B45309">OPEN FOR COLLABORATION</text>
+</svg>

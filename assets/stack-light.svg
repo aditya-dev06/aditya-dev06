@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="296" viewBox="0 0 900 296" role="img" aria-label="Active Learning Stack and Databases">
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .pdot { animation: pulseDot 2.2s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="295" rx="12" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/>
+
+  <!-- Top Section Bar -->
+  <text x="20" y="28" class="mono" font-size="11.5" font-weight="700" fill="#0F172A" letter-spacing="1.4">ACTIVE LEARNING STACK &amp; DATABASES</text>
+  <g transform="translate(650, 14)">
+    <rect x="0" y="0" width="232" height="22" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="13" cy="11" r="3" fill="#B45309" class="pdot"/>
+    <text x="23" y="14.5" class="mono" font-size="9.5" font-weight="700" fill="#B45309" letter-spacing="0.8">EVERY TOOL ACTIVELY IN PROGRESS</text>
+  </g>
+  <line x1="0.5" y1="44" x2="899.5" y2="44" stroke="#D0D7DE" stroke-width="1"/>
+
+  
+    <g transform="translate(16, 58)">
+      <rect x="0" y="0" width="428" height="108" rx="9" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="14" y="23" class="mono" font-size="10.5" font-weight="700" fill="#0F172A" letter-spacing="1.1">01 · LANGUAGES &amp; CORE</text>
+      <!-- Explicit LEARNING badge on every panel -->
+      <rect x="342" y="10" width="72" height="19" rx="4" fill="#DBEAFE" stroke="#0969DA" stroke-opacity="0.4" stroke-width="1"/>
+      <circle cx="352" cy="19.5" r="2.3" fill="#0969DA"/>
+      <text x="359" y="22.8" class="mono" font-size="8.8" font-weight="700" fill="#0969DA" letter-spacing="0.7">LEARNING</text>
+      <line x1="14" y1="34" x2="414" y2="34" stroke="#E2E8F0" stroke-width="1"/>
+      <rect x="14" y="44" width="68" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="24" cy="55" r="2.8" fill="#0969DA"/><text x="33" y="58.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">Python</text><rect x="90" y="44" width="58" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="100" cy="55" r="2.8" fill="#0969DA"/><text x="109" y="58.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">C++</text><rect x="156" y="44" width="96" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="166" cy="55" r="2.8" fill="#0969DA"/><text x="175" y="58.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">TypeScript</text><rect x="260" y="44" width="96" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="270" cy="55" r="2.8" fill="#B45309"/><text x="279" y="58.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">JavaScript</text><rect x="14" y="72" width="58" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="24" cy="83" r="2.8" fill="#1A7F37"/><text x="33" y="86.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">SQL</text><rect x="80" y="72" width="58" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="90" cy="83" r="2.8" fill="#475569"/><text x="99" y="86.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">Bash</text>
+      
+    </g>
+    <g transform="translate(456, 58)">
+      <rect x="0" y="0" width="428" height="108" rx="9" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="14" y="23" class="mono" font-size="10.5" font-weight="700" fill="#0F172A" letter-spacing="1.1">02 · AI / ML &amp; DATA SCIENCE</text>
+      <!-- Explicit LEARNING badge on every panel -->
+      <rect x="342" y="10" width="72" height="19" rx="4" fill="#FEF3C7" stroke="#B45309" stroke-opacity="0.4" stroke-width="1"/>
+      <circle cx="352" cy="19.5" r="2.3" fill="#B45309"/>
+      <text x="359" y="22.8" class="mono" font-size="8.8" font-weight="700" fill="#B45309" letter-spacing="0.7">LEARNING</text>
+      <line x1="14" y1="34" x2="414" y2="34" stroke="#E2E8F0" stroke-width="1"/>
+      <rect x="14" y="44" width="96" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="24" cy="55" r="2.8" fill="#B45309"/><text x="33" y="58.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">TensorFlow</text><rect x="118" y="44" width="110" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="128" cy="55" r="2.8" fill="#B45309"/><text x="137" y="58.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">Scikit-Learn</text><rect x="236" y="44" width="68" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="246" cy="55" r="2.8" fill="#0969DA"/><text x="255" y="58.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">Pandas</text><rect x="312" y="44" width="61" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="322" cy="55" r="2.8" fill="#0969DA"/><text x="331" y="58.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">NumPy</text><rect x="14" y="72" width="96" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="24" cy="83" r="2.8" fill="#C2410C"/><text x="33" y="86.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">Prompt Eng</text><rect x="118" y="72" width="75" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="128" cy="83" r="2.8" fill="#B45309"/><text x="137" y="86.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">Jupyter</text>
+      
+    </g>
+    <g transform="translate(16, 178)">
+      <rect x="0" y="0" width="428" height="102" rx="9" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="14" y="23" class="mono" font-size="10.5" font-weight="700" fill="#0F172A" letter-spacing="1.1">03 · DEVOPS &amp; INFRASTRUCTURE</text>
+      <!-- Explicit LEARNING badge on every panel -->
+      <rect x="342" y="10" width="72" height="19" rx="4" fill="#DCFCE7" stroke="#1A7F37" stroke-opacity="0.4" stroke-width="1"/>
+      <circle cx="352" cy="19.5" r="2.3" fill="#1A7F37"/>
+      <text x="359" y="22.8" class="mono" font-size="8.8" font-weight="700" fill="#1A7F37" letter-spacing="0.7">LEARNING</text>
+      <line x1="14" y1="34" x2="414" y2="34" stroke="#E2E8F0" stroke-width="1"/>
+      <rect x="14" y="44" width="68" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="24" cy="55" r="2.8" fill="#0969DA"/><text x="33" y="58.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">Docker</text><rect x="90" y="44" width="58" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="100" cy="55" r="2.8" fill="#C2410C"/><text x="109" y="58.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">Git</text><rect x="156" y="44" width="124" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="166" cy="55" r="2.8" fill="#0969DA"/><text x="175" y="58.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">GitHub Actions</text><rect x="288" y="44" width="61" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="298" cy="55" r="2.8" fill="#B45309"/><text x="307" y="58.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">Linux</text><rect x="14" y="72" width="61" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="24" cy="83" r="2.8" fill="#1A7F37"/><text x="33" y="86.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">CI/CD</text><rect x="83" y="72" width="75" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="93" cy="83" r="2.8" fill="#0969DA"/><text x="102" y="86.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">VS Code</text>
+      
+    </g>
+    <g transform="translate(456, 178)">
+      <rect x="0" y="0" width="428" height="102" rx="9" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="14" y="23" class="mono" font-size="10.5" font-weight="700" fill="#0F172A" letter-spacing="1.1">04 · DATABASES &amp; STORAGE</text>
+      <!-- Explicit LEARNING badge on every panel -->
+      <rect x="342" y="10" width="72" height="19" rx="4" fill="#FFEDD5" stroke="#C2410C" stroke-opacity="0.4" stroke-width="1"/>
+      <circle cx="352" cy="19.5" r="2.3" fill="#C2410C"/>
+      <text x="359" y="22.8" class="mono" font-size="8.8" font-weight="700" fill="#C2410C" letter-spacing="0.7">LEARNING</text>
+      <line x1="14" y1="34" x2="414" y2="34" stroke="#E2E8F0" stroke-width="1"/>
+      <rect x="14" y="44" width="75" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="24" cy="55" r="2.8" fill="#1A7F37"/><text x="33" y="58.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">MongoDB</text><rect x="97" y="44" width="61" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="107" cy="55" r="2.8" fill="#0969DA"/><text x="116" y="58.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">MySQL</text><rect x="166" y="44" width="68" height="22" rx="5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><circle cx="176" cy="55" r="2.8" fill="#B45309"/><text x="185" y="58.8" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">SQLite</text>
+      <text x="14" y="86" class="mono" font-size="9.5" fill="#64748B">NOSQL DOCUMENTS · RELATIONAL SQL · EMBEDDED STORES</text>
+    </g>
+</svg>
