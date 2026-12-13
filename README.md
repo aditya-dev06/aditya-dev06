@@ -1,20 +1,76 @@
-<!-- LIVING ARCHITECTURAL STUDIO: CONTINUOUS DAY -> EVENING SUNSET -> RAINY NIGHT CYCLE (CLICK TO ENTER INTERACTIVE STUDIO) -->
+<!-- LIVING ARCHITECTURAL STUDIO: CONTINUOUS DAY -> EVENING SUNSET -> RAINY NIGHT CYCLE + LIVE AdityaOS MONITOR -->
 <div align="center">
   <a href="https://aditya-dev06.github.io/aditya-dev06/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/studio-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/studio-light.svg" />
-      <img alt="Aditya Prakash — Living Day/Evening/Night Studio (Click to Enter Interactive Studio, Play Games on Monitor & Toggle Lamp)" src="./assets/studio-dark.svg" width="100%" />
+      <img alt="Aditya Prakash — Living Day/Evening/Night Studio with AdityaOS Monitor (Click to Launch Full Interactive Room)" src="./assets/studio-dark.svg" width="100%" />
     </picture>
   </a>
 </div>
 
+<!-- DIRECT-LAUNCH STUDIO CONTROLS (DEEP-LINK STRAIGHT INTO EACH FEATURE) -->
 <p align="center">
-  <a href="https://aditya-dev06.github.io/aditya-dev06/"><b>Enter Interactive Studio &amp; Games ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/aditya-prakash-36792a375">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:adityaorinal@gmail.com">adityaorinal@gmail.com</a> &nbsp;·&nbsp;
-  <a href="https://github.com/aditya-dev06?tab=repositories">Repositories</a>
+  <b>Monitor Apps:</b>&nbsp;
+  <a href="https://aditya-dev06.github.io/aditya-dev06/?app=folder">📁 Folder</a> &nbsp;·&nbsp;
+  <a href="https://aditya-dev06.github.io/aditya-dev06/?app=games&game=snake">🐍 Play Snake</a> &nbsp;·&nbsp;
+  <a href="https://aditya-dev06.github.io/aditya-dev06/?app=games&game=breakout">🧱 Play Breakout</a> &nbsp;·&nbsp;
+  <a href="https://aditya-dev06.github.io/aditya-dev06/?app=games&game=ttt">🧠 Minimax AI</a> &nbsp;·&nbsp;
+  <a href="https://aditya-dev06.github.io/aditya-dev06/?app=terminal">⌘ Terminal</a> &nbsp;·&nbsp;
+  <a href="https://aditya-dev06.github.io/aditya-dev06/?app=mllab">📈 ML Lab</a>
+  <br/>
+  <sub>
+    <b>Room Controls:</b>&nbsp;
+    <a href="https://aditya-dev06.github.io/aditya-dev06/?time=day">☀ Morning</a> ·
+    <a href="https://aditya-dev06.github.io/aditya-dev06/?time=sunset">🌇 Sunset</a> ·
+    <a href="https://aditya-dev06.github.io/aditya-dev06/?time=night">🌧 Rainy Night</a> ·
+    <a href="https://aditya-dev06.github.io/aditya-dev06/?time=real">🕒 Real Clock</a> ·
+    <a href="https://aditya-dev06.github.io/aditya-dev06/?lamp=off">💡 Toggle Lamp</a> &nbsp;|&nbsp;
+    <a href="https://www.linkedin.com/in/aditya-prakash-36792a375">LinkedIn</a> ·
+    <a href="mailto:adityaorinal@gmail.com">adityaorinal@gmail.com</a>
+  </sub>
 </p>
+
+<br/>
+
+<!-- NATIVE IN-PROFILE CLICKABLE FOLDER (OPENS DIRECTLY ON GITHUB WITHOUT LEAVING PAGE) -->
+<details>
+  <summary><b>📁 <code>Aditya_Prakash/</code></b> &nbsp;<sub>— click to open my details folder right here on GitHub</sub></summary>
+  <br/>
+
+```yaml
+# 📄 about_me.yaml
+name: Aditya Prakash
+handle: aditya-dev06
+university: VIT Bhopal University
+degree: B.Tech CSE (Data Science Specialization)
+location: India
+focus:
+  - AI / Machine Learning & Autonomous Companions
+  - Data Science & Analytics
+  - DevOps & Reproducible Automation
+  - Prompt Engineering & LLM Orchestration
+contact:
+  email: adityaorinal@gmail.com
+  linkedin: https://www.linkedin.com/in/aditya-prakash-36792a375
+```
+
+</details>
+
+<details>
+  <summary><b>📚 Studio Bookshelf</b> &nbsp;<sub>— click to inspect the books on my shelf</sub></summary>
+  <br/>
+
+| Book | Area | Why it's on my desk |
+| :--- | :--- | :--- |
+| **Deep Learning** *(Goodfellow, Bengio & Courville)* | AI / Neural Nets | Theory anchor for backprop, CNNs & sequence models |
+| **Fluent Python** *(Luciano Ramalho)* | Core Python | Idiomatic architecture behind `ai.companion` & `project-gurdian` |
+| **Designing Data-Intensive Applications** *(Martin Kleppmann)* | Data & Databases | How MySQL, SQLite, MongoDB & pipelines work under the hood |
+| **Docker Deep Dive** *(Nigel Poulton)* | DevOps | Containerizing ML services & CI/CD automation |
+| **GENKI I · 初級日本語** | Japanese | Inspired the AI speech-to-speech Kanji Academy in `project-gurdian` |
+| **MongoDB: The Definitive Guide** *(O'Reilly)* | NoSQL Databases | Document modeling, indexing & aggregation pipelines |
+
+</details>
 
 <br/>
 
@@ -58,11 +114,8 @@
 <br/>
 
 <details>
-  <summary><sub><b>Contribution Activity</b> (auto-updated every 6 hours) · <i>Inside the Living Studio</i></sub></summary>
+  <summary><sub><b>Contribution Activity</b> (auto-updated every 6 hours)</sub></summary>
   <br/>
-  <p>
-    <sub>The animated studio above runs a continuous 32-second <b>Day → Golden Sunset → Rainy Midnight → Dawn</b> cycle in pure zero-JS SVG (<a href="./scripts/build_living_studio.py"><code>scripts/build_living_studio.py</code></a>). Click it to enter the <a href="https://aditya-dev06.github.io/aditya-dev06/"><b>full interactive room</b></a> with a working real-time analog clock, clickable brass desk lamp, real book cover reader, pettable cat, and a working <b>AdityaOS</b> monitor with my details folder and playable games (Snake, Breakout, Minimax AI Tic-Tac-Toe, Terminal &amp; ML Lab).</sub>
-  </p>
   <div align="center">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aditya-dev06/aditya-dev06/output/github-snake-dark.svg" />

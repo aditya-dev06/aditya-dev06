@@ -1527,10 +1527,59 @@ goal: Building real software in public &amp; seeking impactful AI/ML or Data int
     }
   }
 
+  /* ----------------------------- URL DEEP-LINK HANDLER ----------------------------- */
+  function applyUrlParams() {
+    const params = new URLSearchParams(window.location.search);
+    const timeParam = (params.get('time') || '').toLowerCase();
+    if (timeParam === 'day' || timeParam === 'morning') {
+      state.autoCycle = false;
+      state.simHour = 9.5;
+      btnAutoCycle.classList.remove('active');
+    } else if (timeParam === 'sunset' || timeParam === 'evening') {
+      state.autoCycle = false;
+      state.simHour = 18.1;
+      btnAutoCycle.classList.remove('active');
+    } else if (timeParam === 'night') {
+      state.autoCycle = false;
+      state.simHour = 22.5;
+      btnAutoCycle.classList.remove('active');
+    } else if (timeParam === 'real') {
+      state.autoCycle = false;
+      state.syncRealTime = true;
+      btnAutoCycle.classList.remove('active');
+      btnRealTime.classList.add('active');
+    }
+
+    const lampParam = (params.get('lamp') || '').toLowerCase();
+    if (lampParam === 'off') setLamp(false, true);
+    else if (lampParam === 'on') setLamp(true, true);
+
+    const bookParam = params.get('book');
+    if (bookParam && BOOKS[bookParam]) {
+      openBookModal(bookParam);
+    }
+
+    const appParam = (params.get('app') || '').toLowerCase();
+    const gameParam = (params.get('game') || '').toLowerCase();
+    const fileParam = (params.get('file') || '').toLowerCase();
+    const zoomParam = params.get('zoom');
+
+    if (appParam && ['desktop', 'folder', 'games', 'terminal', 'mllab'].includes(appParam)) {
+      if (zoomParam !== '0') toggleMonitorZoom(true);
+      openApp(appParam, ['snake', 'breakout', 'ttt'].includes(gameParam) ? gameParam : undefined);
+      if (appParam === 'folder' && fileParam) {
+        renderFolderFile(fileParam);
+      }
+    } else if (zoomParam === '1') {
+      toggleMonitorZoom(true);
+    }
+  }
+
   /* ----------------------------- MASTER 60FPS ANIMATION LOOP ----------------------------- */
   resetSnake();
   resetBreakout();
   resetTTT();
+  applyUrlParams();
 
   let lastTs = performance.now();
   function tick(ts) {

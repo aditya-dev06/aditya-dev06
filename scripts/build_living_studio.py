@@ -166,7 +166,7 @@ def build_studio_cycle_svg(is_dark_host: bool) -> str:
     phase_delay = "-18.5s" if is_dark_host else "-1.5s"
     frame_border = "#253041" if is_dark_host else "#D0D7DE"
 
-    bonsai_branches, bonsai_leaves = generate_bonsai(base_x=408.0, base_y=276.0)
+    bonsai_branches, bonsai_leaves = generate_bonsai(base_x=806.0, base_y=276.0)
     stars_svg, skyline_sil, skyline_wins, rain_petals = generate_cycle_window_elements()
     rain_svg, petals_svg = rain_petals.split("<!-- PETALS_SPLIT -->")
 
@@ -393,6 +393,29 @@ def build_studio_cycle_svg(is_dark_host: bool) -> str:
         0%   {{ transform: translateY(0px); }}
         100% {{ transform: translateY(-44px); }}
       }}
+      @keyframes osScene1 {{
+        0%, 30%   {{ opacity: 1; }}
+        34%, 96%  {{ opacity: 0; }}
+        100%      {{ opacity: 1; }}
+      }}
+      @keyframes osScene2 {{
+        0%, 31%   {{ opacity: 0; }}
+        35%, 64%  {{ opacity: 1; }}
+        68%, 100% {{ opacity: 0; }}
+      }}
+      @keyframes osScene3 {{
+        0%, 65%   {{ opacity: 0; }}
+        69%, 96%  {{ opacity: 1; }}
+        100%      {{ opacity: 0; }}
+      }}
+      @keyframes snakeCrawl {{
+        from {{ stroke-dashoffset: 240; }}
+        to   {{ stroke-dashoffset: 0; }}
+      }}
+      @keyframes applePulse {{
+        0%, 100% {{ r: 3.0; opacity: 1; }}
+        50%      {{ r: 4.1; opacity: 0.72; }}
+      }}
       @keyframes traceLoss {{
         0%   {{ stroke-dashoffset: 110; }}
         65%  {{ stroke-dashoffset: 0; }}
@@ -402,6 +425,12 @@ def build_studio_cycle_svg(is_dark_host: bool) -> str:
         0%, 100% {{ opacity: 0.35; }}
         50%      {{ opacity: 1; }}
       }}
+
+      .os-s1       {{ animation: osScene1 18s ease-in-out infinite; }}
+      .os-s2       {{ animation: osScene2 18s ease-in-out infinite; }}
+      .os-s3       {{ animation: osScene3 18s ease-in-out infinite; }}
+      .snake-body  {{ stroke-dasharray: 44 196; animation: snakeCrawl 4.5s linear infinite; }}
+      .apple-dot   {{ animation: applePulse 1.4s ease-in-out infinite; }}
 
       .cy-sunset  {{ animation: sunsetPhase {CYCLE:.0f}s linear {phase_delay} infinite; }}
       .cy-night   {{ animation: nightPhase {CYCLE:.0f}s linear {phase_delay} infinite; }}
@@ -523,16 +552,16 @@ def build_studio_cycle_svg(is_dark_host: bool) -> str:
     <rect x="334" y="276" width="544" height="12" rx="2.5" fill="#593F2E"/>
     <rect x="334" y="276" width="544" height="2.5" rx="1" fill="#8C674E" opacity="0.65"/>
 
-    <!-- ==================== L-SYSTEM BONSAI ON WINDOWSILL ==================== -->
+    <!-- ==================== L-SYSTEM BONSAI ON RIGHT WINDOWSILL ==================== -->
     <g id="git-bonsai">
-      <ellipse cx="408" cy="277" rx="30" ry="4" fill="#000000" opacity="0.28"/>
+      <ellipse cx="806" cy="277" rx="30" ry="4" fill="#000000" opacity="0.28"/>
       <g class="bonsai-top">
         {bonsai_branches}
         {bonsai_leaves}
       </g>
-      <path d="M 382,260 L 434,260 L 427,276 L 389,276 Z" fill="#A6583E"/>
-      <rect x="379" y="256" width="58" height="5.5" rx="2" fill="#C47154"/>
-      <ellipse cx="408" cy="256" rx="22" ry="3.5" fill="#3B6E4C"/>
+      <path d="M 780,260 L 832,260 L 825,276 L 787,276 Z" fill="#A6583E"/>
+      <rect x="777" y="256" width="58" height="5.5" rx="2" fill="#C47154"/>
+      <ellipse cx="806" cy="256" rx="22" ry="3.5" fill="#3B6E4C"/>
     </g>
 
     <!-- ==================== LEFT WALL: EDITORIAL IDENTITY (AUTO-ADAPTS DAY <-> NIGHT) ==================== -->
@@ -684,63 +713,86 @@ def build_studio_cycle_svg(is_dark_host: bool) -> str:
       <circle cx="629" cy="323" r="1.6" fill="#4ADE80"/>
 
       <g clip-path="url(#screen-clip-{mode})">
-        <rect x="520" y="198" width="218" height="122" fill="#0E141E"/>
-        <rect x="520" y="198" width="218" height="15" fill="#17202E"/>
+        <rect x="520" y="198" width="218" height="122" fill="#0D131D"/>
+        <rect x="520" y="198" width="218" height="15" fill="#151E2C"/>
         <circle cx="529" cy="205.5" r="2.3" fill="#E06C75"/>
         <circle cx="537" cy="205.5" r="2.3" fill="#E5C07B"/>
         <circle cx="545" cy="205.5" r="2.3" fill="#98C379"/>
-        <text x="556" y="208.5" class="mono" font-size="6.8" fill="#8B9BB2">AdityaOS · Games · Folder</text>
-        <line x1="630" y1="213" x2="630" y2="320" stroke="#223044" stroke-width="1"/>
+        <text x="556" y="208.5" class="mono" font-size="6.8" font-weight="700" fill="#E8AF5A">AdityaOS</text>
+        <text x="602" y="208.5" class="mono" font-size="6.2" fill="#8B9BB2">Folder · Games · Shell · ML</text>
 
-        <!-- Live scrolling code pane -->
-        <g transform="translate(527, 222)">
-          <g class="code-feed">
-            <rect x="0"  y="0"   width="28" height="3.2" rx="1.5" fill="#C678DD"/>
-            <rect x="33" y="0"   width="44" height="3.2" rx="1.5" fill="#61AFEF"/>
-            <rect x="8"  y="9"   width="58" height="3.2" rx="1.5" fill="#98C379"/>
-            <rect x="8"  y="18"  width="36" height="3.2" rx="1.5" fill="#E5C07B"/>
-            <rect x="48" y="18"  width="38" height="3.2" rx="1.5" fill="#56B6C2"/>
-            <rect x="14" y="27"  width="66" height="3.2" rx="1.5" fill="#ABB2BF"/>
-            <rect x="14" y="36"  width="46" height="3.2" rx="1.5" fill="#E06C75"/>
-            <rect x="0"  y="46"  width="32" height="3.2" rx="1.5" fill="#C678DD"/>
-            <rect x="37" y="46"  width="52" height="3.2" rx="1.5" fill="#61AFEF"/>
-            <rect x="8"  y="55"  width="48" height="3.2" rx="1.5" fill="#98C379"/>
-            <rect x="8"  y="64"  width="62" height="3.2" rx="1.5" fill="#E5C07B"/>
-            <rect x="14" y="73"  width="42" height="3.2" rx="1.5" fill="#56B6C2"/>
-            <rect x="0"  y="83"  width="28" height="3.2" rx="1.5" fill="#C678DD"/>
-            <rect x="33" y="83"  width="44" height="3.2" rx="1.5" fill="#61AFEF"/>
-            <rect x="8"  y="92"  width="58" height="3.2" rx="1.5" fill="#98C379"/>
-            <rect x="8"  y="101" width="36" height="3.2" rx="1.5" fill="#E5C07B"/>
-          </g>
+        <!-- ===== MONITOR SCENE 1: AdityaOS DESKTOP ICONS ===== -->
+        <g class="os-s1" transform="translate(528, 220)">
+          <!-- Row 1 -->
+          <rect x="0"   y="0" width="62" height="36" rx="4" fill="#162030" stroke="#2D3D56" stroke-width="0.9"/>
+          <rect x="23"  y="6" width="16" height="12" rx="2" fill="#E8AF5A"/>
+          <text x="31"  y="29" text-anchor="middle" class="mono" font-size="5.6" fill="#DCE5F2">Aditya_Prakash</text>
+
+          <rect x="70"  y="0" width="62" height="36" rx="4" fill="#1A2638" stroke="#E8AF5A" stroke-width="1.0"/>
+          <path d="M 94,15 L 101,15 L 101,9 L 108,9" fill="none" stroke="#6BD48E" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="112" cy="9" r="2" fill="#E8AF5A"/>
+          <text x="101" y="29" text-anchor="middle" class="mono" font-size="5.8" font-weight="700" fill="#F6C876">Snake.exe</text>
+
+          <rect x="140" y="0" width="62" height="36" rx="4" fill="#162030" stroke="#2D3D56" stroke-width="0.9"/>
+          <rect x="160" y="7" width="10" height="4" rx="1" fill="#D97757"/>
+          <rect x="172" y="7" width="10" height="4" rx="1" fill="#E8AF5A"/>
+          <rect x="164" y="13" width="14" height="4" rx="1" fill="#58A6FF"/>
+          <text x="171" y="29" text-anchor="middle" class="mono" font-size="5.8" fill="#DCE5F2">Breakout.exe</text>
+
+          <!-- Row 2 -->
+          <rect x="0"   y="44" width="62" height="36" rx="4" fill="#162030" stroke="#2D3D56" stroke-width="0.9"/>
+          <text x="31"  y="60" text-anchor="middle" class="mono" font-size="9" font-weight="800" fill="#68A8EF">X·O</text>
+          <text x="31"  y="73" text-anchor="middle" class="mono" font-size="5.6" fill="#DCE5F2">Minimax_AI</text>
+
+          <rect x="70"  y="44" width="62" height="36" rx="4" fill="#162030" stroke="#2D3D56" stroke-width="0.9"/>
+          <text x="101" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="800" fill="#98C379">&gt;_</text>
+          <text x="101" y="73" text-anchor="middle" class="mono" font-size="5.8" fill="#DCE5F2">Terminal</text>
+
+          <rect x="140" y="44" width="62" height="36" rx="4" fill="#162030" stroke="#2D3D56" stroke-width="0.9"/>
+          <path d="M 158,61 Q 168,59 175,51 T 185,49" fill="none" stroke="#E8AF5A" stroke-width="1.6"/>
+          <text x="171" y="73" text-anchor="middle" class="mono" font-size="5.8" fill="#DCE5F2">ML_Trainer</text>
+
+          <text x="0" y="93" class="mono" font-size="5.5" fill="#7D90A8">● CLICK STUDIO TO PLAY GAMES IN MONITOR</text>
         </g>
 
-        <rect x="520" y="303" width="110" height="17" fill="#131B27"/>
-        <text x="526" y="314" class="mono" font-size="6.8" fill="#98C379">$ open studio</text>
-        <rect x="584" y="307.5" width="4.5" height="7.5" fill="#E8AF5A" class="cursor"/>
+        <!-- ===== MONITOR SCENE 2: LIVE SELF-PLAYING SNAKE GAME ===== -->
+        <g class="os-s2" transform="translate(526, 218)">
+          <rect x="0" y="0" width="206" height="96" rx="4" fill="#090E16" stroke="#233247" stroke-width="0.9"/>
+          <text x="8" y="11" class="mono" font-size="6.0" font-weight="700" fill="#79D494">SNAKE.EXE · LIVE PLAY</text>
+          <text x="198" y="11" text-anchor="end" class="mono" font-size="6.0" fill="#E8AF5A">SCORE: 40</text>
+          <line x1="0" y1="16" x2="206" y2="16" stroke="#1B283A" stroke-width="0.8"/>
+          <!-- Crisp animated snake crawling smoothly along orthogonal grid path -->
+          <path d="M 18,32 L 106,32 L 106,56 L 178,56 L 178,80 L 42,80 L 42,56 L 18,56 Z" fill="none" stroke="#152130" stroke-width="0.7" stroke-dasharray="2 6"/>
+          <path d="M 18,32 L 106,32 L 106,56 L 178,56 L 178,80 L 42,80 L 42,56 L 18,56 Z" fill="none" stroke="#5CC980" stroke-width="5.5" stroke-linecap="square" stroke-linejoin="miter" class="snake-body"/>
+          <!-- Pulsing Golden Apples -->
+          <circle cx="106" cy="32" r="3.2" fill="#E8AF5A" class="apple-dot"/>
+          <circle cx="178" cy="80" r="3.2" fill="#E8AF5A" class="apple-dot" style="animation-delay:0.7s"/>
+          <text x="103" y="91" text-anchor="middle" class="mono" font-size="5.3" fill="#788BA4">CLICK TO PLAY SNAKE, BREAKOUT &amp; MINIMAX AI ↗</text>
+        </g>
 
-        <!-- Live ML Loss Curve + Mini Desktop Icons (Folder + Game) -->
-        <g transform="translate(638, 222)">
-          <text x="0" y="4" class="mono" font-size="6.4" fill="#7F90A8">EPOCH LOSS · 0.042</text>
-          <line x1="0" y1="44" x2="90" y2="44" stroke="#28374E" stroke-width="0.9"/>
-          <line x1="0" y1="12" x2="0"  y2="44" stroke="#28374E" stroke-width="0.9"/>
-          <path d="M 2,16 C 18,18 26,31 44,36 C 62,40 74,41 88,42 L 88,44 L 2,44 Z" fill="url(#loss-fill)"/>
-          <path d="M 2,16 C 18,18 26,31 44,36 C 62,40 74,41 88,42" fill="none" stroke="#E8AF5A" stroke-width="1.6" stroke-linecap="round" class="loss-line"/>
+        <!-- ===== MONITOR SCENE 3: OPEN Aditya_Prakash/ FOLDER & ML LOSS CURVE ===== -->
+        <g class="os-s3" transform="translate(526, 218)">
+          <!-- Left Folder Sidebar -->
+          <rect x="0" y="0" width="84" height="96" rx="3" fill="#121A26"/>
+          <text x="6" y="12" class="mono" font-size="5.8" font-weight="700" fill="#E8AF5A">📁 Aditya_Prakash</text>
+          <rect x="4" y="18" width="76" height="12" rx="2" fill="#1C2C42"/>
+          <text x="8" y="26" class="mono" font-size="5.4" fill="#93C5FD">about_me.yaml</text>
+          <text x="8" y="39" class="mono" font-size="5.4" fill="#9AA9BE">projects.md</text>
+          <text x="8" y="51" class="mono" font-size="5.4" fill="#9AA9BE">learning_stack</text>
+          <text x="8" y="63" class="mono" font-size="5.4" fill="#9AA9BE">databases.txt</text>
+          <text x="8" y="75" class="mono" font-size="5.4" fill="#9AA9BE">repo_langs.json</text>
+          <text x="8" y="87" class="mono" font-size="5.4" fill="#9AA9BE">contact.vcf</text>
 
-          <!-- Mini Neural Graph -->
-          <g transform="translate(8, 56)" stroke="#2F415B" stroke-width="0.8">
-            <line x1="4" y1="4"  x2="36" y2="0"/>
-            <line x1="4" y1="4"  x2="36" y2="14"/>
-            <line x1="4" y1="22" x2="36" y2="14"/>
-            <line x1="4" y1="22" x2="36" y2="28"/>
-            <line x1="36" y1="0"  x2="68" y2="14"/>
-            <line x1="36" y1="14" x2="68" y2="14"/>
-            <line x1="36" y1="28" x2="68" y2="14"/>
-            <circle cx="4"  cy="4"  r="2.4" fill="#61AFEF" class="n-pulse1"/>
-            <circle cx="4"  cy="22" r="2.4" fill="#61AFEF" class="n-pulse2"/>
-            <circle cx="36" cy="0"  r="2.4" fill="#E8AF5A" class="n-pulse2"/>
-            <circle cx="36" cy="14" r="2.4" fill="#E8AF5A" class="n-pulse3"/>
-            <circle cx="36" cy="28" r="2.4" fill="#E8AF5A" class="n-pulse1"/>
-            <circle cx="68" cy="14" r="2.8" fill="#98C379" class="n-pulse3"/>
+          <!-- Right File Preview + Live ML Loss Curve -->
+          <g transform="translate(92, 6)">
+            <text x="0" y="6" class="mono" font-size="5.8" font-weight="700" fill="#E8AF5A">EPOCH LOSS · 0.042</text>
+            <line x1="0" y1="42" x2="108" y2="42" stroke="#28374E" stroke-width="0.9"/>
+            <line x1="0" y1="12" x2="0"   y2="42" stroke="#28374E" stroke-width="0.9"/>
+            <path d="M 2,16 C 22,18 32,31 54,36 C 76,39 92,40 106,41 L 106,42 L 2,42 Z" fill="url(#loss-fill)"/>
+            <path d="M 2,16 C 22,18 32,31 54,36 C 76,39 92,40 106,41" fill="none" stroke="#E8AF5A" stroke-width="1.6" stroke-linecap="round" class="loss-line"/>
+            <text x="0" y="57" class="mono" font-size="5.5" fill="#C7D2E2">db: MongoDB · MySQL</text>
+            <text x="0" y="68" class="mono" font-size="5.5" fill="#98C379">focus: AI/ML · DevOps</text>
+            <text x="0" y="79" class="mono" font-size="5.5" fill="#69A6E8">uni: VIT Bhopal CSE</text>
           </g>
         </g>
       </g>
