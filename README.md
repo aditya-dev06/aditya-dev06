@@ -1,64 +1,71 @@
-<!-- ARCHITECTURAL KINETIC MASTHEAD -->
+<!-- ZERO-JS 60FPS 3D PHONG-SHADED VECTOR ENGINE -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Aditya Prakash — B.Tech CSE (Data Science) · AI/ML · DevOps" src="./assets/hero-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sculpture-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sculpture-light.svg" />
+    <img alt="Aditya Prakash — Zero-JS 3D Vector Sculpture" src="./assets/sculpture-dark.svg" width="100%" />
   </picture>
 </div>
 
-<!-- CLICKABLE ACTION BAR -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/aditya-prakash-36792a375"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/btn-linkedin-dark.svg" width="19.2%" /></picture></a>&nbsp;
-  <a href="mailto:adityaorinal@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img alt="Email Aditya Prakash" src="./assets/btn-email-dark.svg" width="27.8%" /></picture></a>&nbsp;
-  <a href="https://aditya-dev06.github.io/anime-club/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-demo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-demo-light.svg" /><img alt="Live 3D Web Demo" src="./assets/btn-demo-dark.svg" width="23.4%" /></picture></a>&nbsp;
-  <a href="https://github.com/aditya-dev06?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-edu-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-edu-light.svg" /><img alt="VIT Bhopal CSE Data Science" src="./assets/btn-edu-dark.svg" width="26.2%" /></picture></a>
+  <a href="https://www.linkedin.com/in/aditya-prakash-36792a375">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:adityaorinal@gmail.com">adityaorinal@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://aditya-dev06.github.io/anime-club/">Live 3D Demo</a> &nbsp;·&nbsp;
+  <a href="https://github.com/aditya-dev06?tab=repositories">Repositories</a>
 </p>
 
-<!-- SELECTED BUILDS (CLICKABLE 2x2 BENTO GRID) -->
-<p align="center">
-  <a href="https://github.com/aditya-dev06/ai.companion"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-ai-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-ai-light.svg" /><img alt="Rem AI Companion — Autonomous AI Desktop Companion" src="./assets/card-ai-dark.svg" width="49.2%" /></picture></a>&nbsp;
-  <a href="https://github.com/aditya-dev06/project-gurdian"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-guardian-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-guardian-light.svg" /><img alt="Project Guardian — Habit Auditor & AI Speech Academy" src="./assets/card-guardian-dark.svg" width="49.2%" /></picture></a>
-</p>
+<br/>
 
-<p align="center">
-  <a href="https://github.com/aditya-dev06/VITLIFE"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-vitlife-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-vitlife-light.svg" /><img alt="VIT Life Portal — Campus Lifestyle & Management Platform" src="./assets/card-vitlife-dark.svg" width="49.2%" /></picture></a>&nbsp;
-  <a href="https://github.com/aditya-dev06/anime-club"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-anime-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-anime-light.svg" /><img alt="Anime Club 3D — Scroll-Driven 3D Booking & Gate Scanner" src="./assets/card-anime-dark.svg" width="49.2%" /></picture></a>
-</p>
+### Selected Work
 
-<!-- LIVE REPO LANGUAGES (AUTO-SCANNED & RANKED BY USAGE) + CURRENT FOCUS -->
-<p align="center">
-  <a href="https://github.com/aditya-dev06?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-dev06&layout=compact&langs_count=8&exclude_repo=aditya-dev06&disable_animations=true&card_width=520&bg_color=11161f&border_color=253041&border_radius=12&title_color=e09f3e&text_color=e6edf3&custom_title=Languages%20Across%20All%20Repos" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-dev06&layout=compact&langs_count=8&exclude_repo=aditya-dev06&disable_animations=true&card_width=520&bg_color=f8fafc&border_color=d0d7de&border_radius=12&title_color=b45309&text_color=0f172a&custom_title=Languages%20Across%20All%20Repos" /><img alt="Languages Across All Repos Ranked by Usage" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-dev06&layout=compact&langs_count=8&exclude_repo=aditya-dev06&disable_animations=true&card_width=520&bg_color=11161f&border_color=253041&border_radius=12&title_color=e09f3e&text_color=e6edf3&custom_title=Languages%20Across%20All%20Repos" width="57.4%" /></picture></a>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/focus-light.svg" /><img alt="Current Focus & Student Track" src="./assets/focus-dark.svg" width="40.6%" /></picture>
-</p>
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| **[`ai.companion`](https://github.com/aditya-dev06/ai.companion)** | Autonomous desktop AI companion with live screen vision, knowledge distillation & RL | `Python` |
+| **[`project-gurdian`](https://github.com/aditya-dev06/project-gurdian)** | Windows habit & GitHub commit auditor paired with an AI speech-to-speech Japanese academy | `Python` |
+| **[`VITLIFE`](https://github.com/aditya-dev06/VITLIFE)** | All-in-one campus platform for VIT Bhopal — timetable, PYQs, clubs, roadmaps & events *(★ 2)* | `JavaScript` `Python` |
+| **[`anime-club`](https://github.com/aditya-dev06/anime-club)** | Scroll-driven software-rendered 3D event booking site & QR gate scanner · [Live ↗](https://aditya-dev06.github.io/anime-club/) | `TypeScript` |
 
-<!-- ACTIVE LEARNING STACK & SEPARATE DATABASES SECTION -->
-<div align="center">
+<br/>
+
+### Languages Across All Repos
+
+<sub>Auto-scanned from all my repositories and ranked by actual code usage.</sub>
+
+<p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-    <img alt="Active Learning Stack & Databases (MongoDB, MySQL, SQLite)" src="./assets/stack-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-dev06&layout=compact&langs_count=8&exclude_repo=aditya-dev06&disable_animations=true&hide_border=true&hide_title=true&card_width=520&bg_color=0d1117&text_color=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-dev06&layout=compact&langs_count=8&exclude_repo=aditya-dev06&disable_animations=true&hide_border=true&hide_title=true&card_width=520&bg_color=ffffff&text_color=1f2328" />
+    <img alt="Languages Across All Repos Ranked by Usage" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-dev06&layout=compact&langs_count=8&exclude_repo=aditya-dev06&disable_animations=true&hide_border=true&hide_title=true&card_width=520&bg_color=0d1117&text_color=c9d1d9" />
   </picture>
-</div>
+</p>
 
-<!-- INTERACTIVE CONTRIBUTION ACTIVITY DRAWER -->
+### Currently Learning
+
+<sub>Everything below is part of my active student learning path — building projects to turn theory into intuition.</sub>
+
+| Focus | Technologies *(actively learning)* |
+| :--- | :--- |
+| **Languages & Core** | `Python` · `C++` · `TypeScript` · `JavaScript` · `SQL` · `Bash` |
+| **AI / ML & Data Science** | `TensorFlow` · `Scikit-Learn` · `Pandas` · `NumPy` · `Prompt Engineering` · `Jupyter` |
+| **DevOps & Infrastructure** | `Docker` · `Git` · `GitHub Actions` · `Linux` · `CI/CD` |
+
+### Databases *(Learning)*
+
+`MongoDB` &nbsp;·&nbsp; `MySQL` &nbsp;·&nbsp; `SQLite`
+
+<br/>
+
 <details>
-  <summary><sub><b>Live Contribution Activity Graph (Auto-Updated Every 6 Hours)</b></sub></summary>
+  <summary><sub><b>Contribution Activity</b> (auto-updated every 6 hours) · <i>How the 3D header works</i></sub></summary>
   <br/>
+  <p>
+    <sub>The 3D sculpture at the top runs with <b>zero JavaScript</b> and <b>zero video/GIF</b> — it is a custom Python 3D perspective software renderer (<a href="./scripts/render_3d_hero.py"><code>scripts/render_3d_hero.py</code></a>) computing Blinn-Phong directional lighting, exact back-face culling, and dual-layer front/back gyroscopic occlusion directly into pure SMIL SVG keyframes.</sub>
+  </p>
   <div align="center">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aditya-dev06/aditya-dev06/output/github-snake-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aditya-dev06/aditya-dev06/output/github-snake.svg" />
-      <img alt="Live Contribution Activity Snake" src="https://raw.githubusercontent.com/aditya-dev06/aditya-dev06/output/github-snake-dark.svg" width="100%" />
+      <img alt="Contribution Snake" src="https://raw.githubusercontent.com/aditya-dev06/aditya-dev06/output/github-snake-dark.svg" width="100%" />
     </picture>
   </div>
 </details>
-
-<!-- SIGNATURE ARCHITECTURAL FOOTER -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-    <img alt="Aditya Prakash — Open for Collaboration" src="./assets/footer-dark.svg" width="100%" />
-  </picture>
-</div>
