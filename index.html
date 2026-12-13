@@ -1,219 +1,415 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aditya Prakash | CSE Student & Data Scientist</title>
-  <meta name="description" content="Portfolio of Aditya Prakash, Computer Science & Engineering student specializing in Data Science, AI/ML, and DevOps. Learn about my tech stack, projects, and goals.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditya Prakash — Living Interactive Studio</title>
+  <meta name="description" content="Interactive living studio of Aditya Prakash (B.Tech CSE Data Science @ VIT Bhopal). Explore a live Day/Evening/Night window, functional desk lamp, working clock, real books, and AdityaOS with playable games." />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div id="studio-viewport" class="studio-viewport" data-phase="night" data-lamp="on">
+    <!-- Ambient Interior Studio Wall -->
+    <div class="room-wall" id="room-wall">
+      <div class="wall-paneling"></div>
+      <div class="wall-vignette"></div>
+      <div class="sunbeam-overlay" id="sunbeam-overlay"></div>
 
-  <!-- Dynamic Neural Network Background Canvas -->
-  <canvas id="neural-canvas"></canvas>
+      <!-- Left Architectural Identity Plaque -->
+      <header class="wall-plaque">
+        <div class="plaque-eyebrow">VIT BHOPAL · B.TECH CSE (DATA SCIENCE)</div>
+        <h1 class="plaque-name">Aditya <span>Prakash</span></h1>
+        <p class="plaque-sub">Building autonomous AI companions, data pipelines &amp; DevOps systems — learning in public.</p>
+        <div class="plaque-hint">Click the monitor, lamp, books, coffee mug, or cat to interact.</div>
+      </header>
 
-  <header class="navbar">
-    <div class="nav-container">
-      <a href="#" class="logo">
-        <span class="logo-prefix">AP</span>.dev
-      </a>
-      <nav class="nav-links">
-        <a href="#about" class="nav-item">About</a>
-        <a href="#specialties" class="nav-item">Specialties</a>
-        <a href="#skills" class="nav-item">Skills</a>
-        <a href="#contact" class="nav-item btn-primary-sm">Get In Touch</a>
-      </nav>
+      <!-- Wall Shelf with Real Book Covers & Working Real-Time Analog Clock -->
+      <section class="wall-shelf-area" aria-label="Bookshelf and wall clock">
+        <!-- Working Analog Wall Clock (Synced to Real System Time) -->
+        <button class="wall-clock" id="wall-clock" type="button" title="Live Studio Clock">
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="46" class="clock-rim" />
+            <circle cx="50" cy="50" r="41" class="clock-face" />
+            <!-- 12 Hour Markers -->
+            <g class="clock-ticks" stroke-linecap="round">
+              <line x1="50" y1="13" x2="50" y2="20" stroke-width="2.6" />
+              <line x1="87" y1="50" x2="80" y2="50" stroke-width="2.6" />
+              <line x1="50" y1="87" x2="50" y2="80" stroke-width="2.6" />
+              <line x1="13" y1="50" x2="20" y2="50" stroke-width="2.6" />
+              <line x1="68.5" y1="18" x2="66" y2="22.3" stroke-width="1.5" />
+              <line x1="82" y1="31.5" x2="77.7" y2="34" stroke-width="1.5" />
+              <line x1="82" y1="68.5" x2="77.7" y2="66" stroke-width="1.5" />
+              <line x1="68.5" y1="82" x2="66" y2="77.7" stroke-width="1.5" />
+              <line x1="31.5" y1="82" x2="34" y2="77.7" stroke-width="1.5" />
+              <line x1="18" y1="68.5" x2="22.3" y2="66" stroke-width="1.5" />
+              <line x1="18" y1="31.5" x2="22.3" y2="34" stroke-width="1.5" />
+              <line x1="31.5" y1="18" x2="34" y2="22.3" stroke-width="1.5" />
+            </g>
+            <line id="clock-hour" x1="50" y1="50" x2="50" y2="27" class="hand-hour" />
+            <line id="clock-min" x1="50" y1="50" x2="50" y2="19" class="hand-min" />
+            <line id="clock-sec" x1="50" y1="56" x2="50" y2="16" class="hand-sec" />
+            <circle cx="50" cy="50" r="3.4" class="clock-pin" />
+          </svg>
+          <span class="clock-tooltip" id="clock-digital">00:00:00</span>
+        </button>
+
+        <!-- Real Illustrated Book Spines on Wall Shelf -->
+        <div class="shelf-books">
+          <button class="book-spine book-dl" data-book="deep-learning" title="Deep Learning — Goodfellow, Bengio & Courville">
+            <span class="spine-band gold"></span>
+            <span class="spine-title">DEEP LEARNING</span>
+            <span class="spine-pub">MIT</span>
+          </button>
+          <button class="book-spine book-py" data-book="fluent-python" title="Fluent Python — Luciano Ramalho">
+            <span class="spine-band light"></span>
+            <span class="spine-title">FLUENT PYTHON</span>
+            <span class="spine-pub">O'R</span>
+          </button>
+          <button class="book-spine book-ddia" data-book="ddia" title="Designing Data-Intensive Applications — Martin Kleppmann">
+            <span class="spine-band cream"></span>
+            <span class="spine-title">DATA-INTENSIVE APPS</span>
+            <span class="spine-pub">O'R</span>
+          </button>
+          <button class="book-spine book-docker" data-book="docker" title="Docker Deep Dive — Nigel Poulton">
+            <span class="spine-band sky"></span>
+            <span class="spine-title">DOCKER DEEP DIVE</span>
+            <span class="spine-pub">OPS</span>
+          </button>
+          <button class="book-spine book-genki" data-book="genki" title="GENKI I — Integrated Elementary Japanese">
+            <span class="spine-band ivory"></span>
+            <span class="spine-title">GENKI I · 日本語</span>
+            <span class="spine-pub">JP</span>
+          </button>
+          <button class="book-spine book-mongo leaning" data-book="mongodb" title="MongoDB: The Definitive Guide — O'Reilly">
+            <span class="spine-band mint"></span>
+            <span class="spine-title">MONGODB GUIDE</span>
+            <span class="spine-pub">DB</span>
+          </button>
+          <div class="shelf-origami" title="Brass Origami Accent"></div>
+        </div>
+        <div class="timber-shelf"></div>
+      </section>
+
+      <!-- Panoramic Window with Live 60fps Day -> Evening -> Night Canvas -->
+      <section class="window-frame" aria-label="Panoramic studio window">
+        <div class="window-inner">
+          <canvas id="sky-canvas" width="900" height="440"></canvas>
+          <div class="window-mullion-v m1"></div>
+          <div class="window-mullion-v m2"></div>
+          <div class="window-mullion-h"></div>
+          <div class="window-glass-sheen"></div>
+        </div>
+        <!-- Procedural Swaying L-System Bonsai on Windowsill -->
+        <button class="bonsai-container" id="bonsai-btn" type="button" title="Procedural L-System Git Bonsai — Click to rustle">
+          <canvas id="bonsai-canvas" width="160" height="150"></canvas>
+        </button>
+        <div class="window-sill"></div>
+      </section>
     </div>
-  </header>
 
-  <main>
-    <!-- Hero Section -->
-    <section class="hero-section" id="hero">
-      <div class="hero-content">
-        <div class="tagline">COMPUTER SCIENCE & ENGINEERING STUDENT</div>
-        <h1 class="hero-title">Aditya Prakash</h1>
-        <p class="hero-subtitle">
-          Specializing in <span class="highlight-ds">Data Science</span>, <span class="highlight-ai">AI/ML</span>, and <span class="highlight-devops">DevOps</span>. 
-          Building smart, reliable, and scalable digital workflows.
-        </p>
-        <div class="hero-actions">
-          <a href="#specialties" class="btn-primary">Explore My Work</a>
-          <a href="#contact" class="btn-secondary">Let's Connect</a>
+    <!-- Realistic Wood-Grain Studio Desk -->
+    <div class="studio-desk" id="studio-desk">
+      <div class="desk-edge-highlight"></div>
+      <div class="desk-wood-grain"></div>
+      <div class="desk-lamp-pool" id="desk-lamp-pool"></div>
+      <div class="desk-monitor-spill" id="desk-monitor-spill"></div>
+
+      <!-- Left Desk Props: Real Book Stack, Succulent & Studio Headphones -->
+      <div class="desk-left-props">
+        <div class="desk-book-stack">
+          <button class="desk-book db-top" data-book="hands-on-ml" title="Hands-On Machine Learning — Aurélien Géron">
+            <span>HANDS-ON ML · SCIKIT &amp; TF</span>
+          </button>
+          <button class="desk-book db-mid" data-book="ddia" title="Designing Data-Intensive Applications">
+            <span>DESIGNING DATA-INTENSIVE APPS</span>
+          </button>
+          <button class="desk-book db-bot" data-book="modern-cpp" title="Effective Modern C++ — Scott Meyers">
+            <span>EFFECTIVE MODERN C++</span>
+          </button>
+          <div class="mini-succulent" aria-hidden="true">
+            <div class="succ-leaves"></div>
+            <div class="succ-pot"></div>
+          </div>
+        </div>
+
+        <div class="desk-headphones" title="Studio Headphones" aria-hidden="true">
+          <div class="hp-band"></div>
+          <div class="hp-cup left"></div>
+          <div class="hp-cup right"></div>
         </div>
       </div>
-    </section>
 
-    <!-- About Section -->
-    <section class="section container" id="about">
-      <h2 class="section-title">Who I Am</h2>
-      <div class="about-grid">
-        <div class="about-card glass">
-          <div class="card-glow"></div>
-          <h3>The Mindset</h3>
-          <p>
-            As a B.Tech student with a hyper-focused specialization in **Data Science**, I look at code through the lens of data integrity, model robustness, and reproducible environment deployment. 
-          </p>
-          <p>
-            I bridge the gap between rigorous mathematical models (AI/ML) and solid software infrastructure (DevOps) using highly structured frameworks and automated pipelines.
-          </p>
-        </div>
-        <div class="about-stats glass">
-          <div class="stat-item">
-            <span class="stat-number highlight-ds">DS</span>
-            <span class="stat-label">Data Science & Analytics</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number highlight-ai">AI</span>
-            <span class="stat-label">Machine Learning & LLMs</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number highlight-devops">∞</span>
-            <span class="stat-label">DevOps & Automation</span>
-          </div>
-        </div>
+      <!-- Functional Interactive Brass Architect's Desk Lamp -->
+      <button class="architect-lamp" id="desk-lamp-btn" type="button" aria-pressed="true" title="Click to toggle brass desk lamp ON/OFF">
+        <div class="lamp-cone" id="lamp-cone"></div>
+        <svg viewBox="0 0 180 260" class="lamp-svg" aria-hidden="true">
+          <ellipse cx="64" cy="244" rx="34" ry="7" fill="rgba(0,0,0,0.42)" />
+          <path d="M 38,243 C 38,229 90,229 90,243 Z" fill="url(#brassGrad)" />
+          <rect x="35" y="241" width="58" height="5" rx="2.5" fill="#7D5824" />
+          <path d="M 64,233 L 36,126 L 128,44" fill="none" stroke="url(#brassGrad)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="36" cy="126" r="6.5" fill="#7D5824" stroke="#D8A75C" stroke-width="1.8" />
+          <path d="M 108,30 L 148,20 L 168,52 L 108,56 Z" fill="url(#brassGrad)" />
+          <!-- Pull Switch Chain -->
+          <line x1="126" y1="54" x2="126" y2="75" stroke="#D8A75C" stroke-width="1.6" stroke-dasharray="2 2" />
+          <circle cx="126" cy="77" r="3.2" fill="#E9BE72" />
+          <ellipse cx="138" cy="54" rx="28" ry="6.5" class="lamp-bulb" id="lamp-bulb" />
+          <defs>
+            <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#E5B96D" />
+              <stop offset="55%" stop-color="#BE8B3E" />
+              <stop offset="100%" stop-color="#875E23" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </button>
+
+      <!-- Open Sketchbook & Brass Pen -->
+      <div class="desk-sketchbook" aria-hidden="true">
+        <div class="sketch-page left"></div>
+        <div class="sketch-page right"></div>
+        <div class="sketch-pen"></div>
       </div>
-    </section>
 
-    <!-- Specialties Section -->
-    <section class="section container" id="specialties">
-      <h2 class="section-title">Areas of Expertise</h2>
-      <div class="specialties-grid">
-        
-        <!-- Specialty Card 1 -->
-        <div class="spec-card glass">
-          <div class="spec-icon ds-icon">📊</div>
-          <h3>Data Science & Analytics</h3>
-          <p>Analyzing complex datasets, designing visualization workflows, and drawing intelligence using structured statistical analysis.</p>
-          <ul class="spec-list">
-            <li>NumPy & Pandas Processing</li>
-            <li>Matplotlib & Seaborn Plots</li>
-            <li>SQL Database Orchestration</li>
-          </ul>
+      <!-- Interactive Steaming Ceramic Coffee Mug -->
+      <button class="coffee-mug" id="coffee-mug-btn" type="button" title="Click to pour fresh coffee">
+        <span class="steam s1"></span>
+        <span class="steam s2"></span>
+        <span class="steam s3"></span>
+        <span class="mug-body"><span class="mug-coffee"></span></span>
+        <span class="mug-handle"></span>
+      </button>
+
+      <!-- REAL WORKING ULTRAWIDE STUDIO MONITOR (AdityaOS) -->
+      <section class="monitor-rig" id="monitor-rig" aria-label="Interactive AdityaOS Workstation Monitor">
+        <div class="monitor-bezel">
+          <div class="monitor-screen" id="monitor-screen">
+            <!-- OS Top Menu Bar -->
+            <div class="os-topbar">
+              <div class="os-topbar-left">
+                <span class="os-dot red"></span>
+                <span class="os-dot amber"></span>
+                <span class="os-dot green"></span>
+                <span class="os-brand">AdityaOS</span>
+              </div>
+              <div class="os-topbar-tabs" role="tablist">
+                <button class="os-tab active" data-app="desktop" title="Desktop">Home</button>
+                <button class="os-tab" data-app="folder" title="Aditya_Prakash Folder">📁 Folder</button>
+                <button class="os-tab" data-app="games" title="Playable Games">🎮 Games</button>
+                <button class="os-tab" data-app="terminal" title="Terminal">⌘ Shell</button>
+                <button class="os-tab" data-app="mllab" title="ML Training Lab">📈 ML</button>
+              </div>
+              <div class="os-topbar-right">
+                <span class="os-clock" id="os-clock">00:00</span>
+                <button class="os-zoom-btn" id="monitor-zoom-btn" type="button" title="Zoom into Monitor / Exit Fullscreen">⤢</button>
+              </div>
+            </div>
+
+            <!-- OS Viewport Area -->
+            <div class="os-workspace">
+              <!-- VIEW 1: DESKTOP HOME -->
+              <div class="os-view active" id="view-desktop">
+                <div class="desktop-grid">
+                  <button class="desktop-icon" data-open="folder">
+                    <span class="ico-box folder-ico">📁</span>
+                    <span class="ico-label">Aditya_Prakash</span>
+                  </button>
+                  <button class="desktop-icon" data-open="games" data-game="snake">
+                    <span class="ico-box game-ico">🐍</span>
+                    <span class="ico-label">Snake.exe</span>
+                  </button>
+                  <button class="desktop-icon" data-open="games" data-game="breakout">
+                    <span class="ico-box game-ico">🧱</span>
+                    <span class="ico-label">Breakout.exe</span>
+                  </button>
+                  <button class="desktop-icon" data-open="games" data-game="ttt">
+                    <span class="ico-box game-ico">🧠</span>
+                    <span class="ico-label">Minimax_AI.exe</span>
+                  </button>
+                  <button class="desktop-icon" data-open="terminal">
+                    <span class="ico-box term-ico">&gt;_</span>
+                    <span class="ico-label">Terminal</span>
+                  </button>
+                  <button class="desktop-icon" data-open="mllab">
+                    <span class="ico-box ml-ico">📈</span>
+                    <span class="ico-label">ML_Trainer</span>
+                  </button>
+                </div>
+                <div class="desktop-status-strip">
+                  <span>● VIT Bhopal · CSE (Data Science)</span>
+                  <button class="mini-pill-btn" id="desktop-zoom-cta" type="button">Expand Monitor ⤢</button>
+                </div>
+              </div>
+
+              <!-- VIEW 2: PERSONAL DETAILS FOLDER EXPLORER (Aditya_Prakash/) -->
+              <div class="os-view" id="view-folder">
+                <div class="explorer-layout">
+                  <aside class="explorer-sidebar">
+                    <div class="explorer-dir-title">📁 Aditya_Prakash/</div>
+                    <button class="file-item active" data-file="about">📄 about_me.yaml</button>
+                    <button class="file-item" data-file="projects">📄 projects.md</button>
+                    <button class="file-item" data-file="learning">📄 learning_stack.txt</button>
+                    <button class="file-item" data-file="databases">📄 databases.txt</button>
+                    <button class="file-item" data-file="languages">📊 repo_languages.json</button>
+                    <button class="file-item" data-file="contact">📇 contact.vcf</button>
+                  </aside>
+                  <div class="explorer-preview" id="explorer-preview"></div>
+                </div>
+              </div>
+
+              <!-- VIEW 3: PLAYABLE ARCADE GAMES (Snake, Breakout, Minimax AI Tic-Tac-Toe) -->
+              <div class="os-view" id="view-games">
+                <div class="games-header">
+                  <div class="game-switcher">
+                    <button class="g-btn active" data-game="snake">🐍 Snake</button>
+                    <button class="g-btn" data-game="breakout">🧱 Breakout</button>
+                    <button class="g-btn" data-game="ttt">🧠 AI Tic-Tac-Toe</button>
+                  </div>
+                  <div class="game-score-box">
+                    <span id="game-hud">Score: 0</span>
+                    <button class="g-restart" id="game-restart-btn" type="button">↻ Restart</button>
+                  </div>
+                </div>
+
+                <!-- Game 1 & 2 Canvas Stage -->
+                <div class="game-stage" id="canvas-game-stage">
+                  <canvas id="game-canvas" width="380" height="220"></canvas>
+                  <div class="game-controls-bar" id="snake-dpad">
+                    <button type="button" data-dir="up">▲</button>
+                    <button type="button" data-dir="left">◀</button>
+                    <button type="button" data-dir="down">▼</button>
+                    <button type="button" data-dir="right">▶</button>
+                    <span class="ctrl-hint">Arrows / WASD</span>
+                  </div>
+                  <div class="game-controls-bar hidden" id="breakout-hint">
+                    <span class="ctrl-hint">Move mouse or ◀ ▶ keys to bounce · Click canvas to launch</span>
+                  </div>
+                </div>
+
+                <!-- Game 3: Minimax AI Tic-Tac-Toe -->
+                <div class="ttt-stage hidden" id="ttt-stage">
+                  <div class="ttt-top">
+                    <span id="ttt-status">Your turn (X) vs Minimax AI (O)</span>
+                    <label class="ttt-mode">
+                      <input type="checkbox" id="ttt-unbeatable" checked /> Unbeatable AI
+                    </label>
+                  </div>
+                  <div class="ttt-board" id="ttt-board"></div>
+                </div>
+              </div>
+
+              <!-- VIEW 4: INTERACTIVE SHELL TERMINAL -->
+              <div class="os-view" id="view-terminal">
+                <div class="term-output" id="term-output"></div>
+                <form class="term-input-row" id="term-form">
+                  <span class="term-prompt">aditya@vitb:~$</span>
+                  <input type="text" id="term-input" autocomplete="off" spellcheck="false" placeholder="type 'help', 'projects', 'play snake', 'lamp'..." />
+                </form>
+              </div>
+
+              <!-- VIEW 5: LIVE ML TRAINING LAB -->
+              <div class="os-view" id="view-mllab">
+                <div class="ml-toolbar">
+                  <label>LR: <input type="range" id="ml-lr" min="1" max="10" value="4" /><span id="ml-lr-val">0.04</span></label>
+                  <span id="ml-metrics">Epoch 0 · Loss —</span>
+                  <button class="g-restart" id="ml-train-btn" type="button">▶ Retrain</button>
+                </div>
+                <canvas id="ml-canvas" width="380" height="210"></canvas>
+              </div>
+            </div>
+          </div>
+          <div class="monitor-chin">
+            <span class="monitor-led"></span>
+          </div>
         </div>
-
-        <!-- Specialty Card 2 -->
-        <div class="spec-card glass">
-          <div class="spec-icon ai-icon">🧠</div>
-          <h3>AI & Machine Learning</h3>
-          <p>Developing predictive models, evaluating validation parameters, and exploring large language model orchestration.</p>
-          <ul class="spec-list">
-            <li>Scikit-Learn Classifiers</li>
-            <li>TensorFlow Neural Nets</li>
-            <li>Advanced Prompt Engineering</li>
-          </ul>
+        <div class="monitor-stand-neck"></div>
+        <div class="monitor-stand-base"></div>
+        <!-- Mechanical Keyboard & Mouse -->
+        <div class="desk-keyboard" aria-hidden="true">
+          <div class="kb-row"></div>
+          <div class="kb-row"></div>
+          <div class="kb-space"></div>
         </div>
+        <div class="desk-mouse" aria-hidden="true"></div>
+      </section>
 
-        <!-- Specialty Card 3 -->
-        <div class="spec-card glass">
-          <div class="spec-icon devops-icon">⚙️</div>
-          <h3>DevOps & Infrastructure</h3>
-          <p>Applying automated containerized deployments, local environment management, and cloud orchestration practices.</p>
-          <ul class="spec-list">
-            <li>Docker Containerization</li>
-            <li>Linux System Engineering</li>
-            <li>Git & GitHub Pipelines</li>
-          </ul>
-        </div>
+      <!-- Interactive Living Desk Companion Cat -->
+      <button class="desk-cat" id="desk-cat-btn" type="button" title="Click to pet the studio cat">
+        <span class="cat-heart" id="cat-heart">♥</span>
+        <span class="cat-zzz" id="cat-zzz">z</span>
+        <svg viewBox="0 0 110 72" aria-hidden="true">
+          <ellipse cx="52" cy="60" rx="44" ry="8" fill="rgba(0,0,0,0.36)" />
+          <path d="M 84,52 C 102,50 107,32 95,24" fill="none" stroke="#D8B388" stroke-width="7" stroke-linecap="round" class="cat-tail-svg" />
+          <g class="cat-body-svg">
+            <ellipse cx="56" cy="46" rx="34" ry="17" fill="#D8B388" />
+            <path d="M 48,32 Q 52,38 49,43 M 58,31 Q 62,38 59,44 M 68,33 Q 71,39 68,44" fill="none" stroke="#A67E53" stroke-width="2.2" stroke-linecap="round" opacity="0.65" />
+          </g>
+          <g transform="translate(8, 36)">
+            <polygon points="10,-3 14,-16 22,-6" fill="#D8B388" />
+            <polygon points="12.5,-4 14.5,-12 19,-5.5" fill="#B8895C" />
+            <polygon points="28,-6 35,-16 38,-3" fill="#D8B388" />
+            <polygon points="30.5,-5.5 34.5,-12 36,-4" fill="#B8895C" />
+            <ellipse cx="24" cy="4" rx="15.5" ry="13" fill="#D8B388" />
+            <polygon points="22.5,6.8 25.5,6.8 24,8.6" fill="#A66253" />
+            <g stroke="#A67E53" stroke-width="0.9" opacity="0.72">
+              <line x1="10" y1="6" x2="2" y2="4.5" />
+              <line x1="10" y1="8.8" x2="2" y2="9.8" />
+              <line x1="38" y1="6" x2="46" y2="4.5" />
+              <line x1="38" y1="8.8" x2="46" y2="9.8" />
+            </g>
+            <!-- Awake Eyes -->
+            <g class="cat-eyes-awake">
+              <circle cx="19" cy="3" r="2" fill="#2A2018" />
+              <circle cx="29" cy="3" r="2" fill="#2A2018" />
+              <circle cx="19.7" cy="2.3" r="0.65" fill="#FFFFFF" />
+              <circle cx="29.7" cy="2.3" r="0.65" fill="#FFFFFF" />
+            </g>
+            <!-- Sleeping Eyes -->
+            <g class="cat-eyes-sleep">
+              <path d="M 16,3.5 Q 19,6.5 22,3.5" fill="none" stroke="#4D3726" stroke-width="1.5" stroke-linecap="round" />
+              <path d="M 26,3.5 Q 29,6.5 32,3.5" fill="none" stroke="#4D3726" stroke-width="1.5" stroke-linecap="round" />
+            </g>
+          </g>
+        </svg>
+      </button>
+    </div>
 
+    <!-- Discreet Architectural Bottom Studio Control Bar -->
+    <footer class="studio-hud">
+      <div class="hud-group">
+        <span class="hud-time-badge" id="hud-time-label">22:30 · RAINY NIGHT</span>
+        <input type="range" id="time-scrubber" min="0" max="24" step="0.05" value="22.5" aria-label="Time of day cycle" />
+        <button class="hud-btn" data-preset="9" title="Morning">☀</button>
+        <button class="hud-btn" data-preset="18.1" title="Evening Sunset">🌇</button>
+        <button class="hud-btn" data-preset="22.5" title="Rainy Midnight">🌧</button>
+        <button class="hud-btn active" id="btn-auto-cycle" title="Continuous Day-Evening-Night Cycle">⟳ Cycle</button>
+        <button class="hud-btn" id="btn-real-time" title="Sync sky to your real clock">🕒 Real</button>
       </div>
-    </section>
-
-    <!-- Interactive Skills Section -->
-    <section class="section container" id="skills">
-      <h2 class="section-title">My Tech Stack</h2>
-      <div class="skills-filter-container">
-        <div class="filter-buttons">
-          <button class="filter-btn active" data-filter="all">All Skills</button>
-          <button class="filter-btn" data-filter="lang">Languages</button>
-          <button class="filter-btn" data-filter="data">Data & ML</button>
-          <button class="filter-btn" data-filter="ops">DevOps & Systems</button>
-        </div>
-        
-        <div class="skills-grid">
-          <!-- Languages -->
-          <div class="skill-tag glass" data-category="lang">
-            <span class="skill-name">Python</span>
-          </div>
-          <div class="skill-tag glass" data-category="lang">
-            <span class="skill-name">C++</span>
-          </div>
-          <div class="skill-tag glass" data-category="lang">
-            <span class="skill-name">SQL</span>
-          </div>
-          <div class="skill-tag glass" data-category="lang">
-            <span class="skill-name">Prompt Engineering</span>
-          </div>
-
-          <!-- Data & ML -->
-          <div class="skill-tag glass" data-category="data">
-            <span class="skill-name">NumPy</span>
-          </div>
-          <div class="skill-tag glass" data-category="data">
-            <span class="skill-name">Pandas</span>
-          </div>
-          <div class="skill-tag glass" data-category="data">
-            <span class="skill-name">Scikit-Learn</span>
-          </div>
-          <div class="skill-tag glass" data-category="data">
-            <span class="skill-name">TensorFlow</span>
-          </div>
-          <div class="skill-tag glass" data-category="data">
-            <span class="skill-name">Matplotlib</span>
-          </div>
-
-          <!-- DevOps -->
-          <div class="skill-tag glass" data-category="ops">
-            <span class="skill-name">Docker</span>
-          </div>
-          <div class="skill-tag glass" data-category="ops">
-            <span class="skill-name">Linux / Bash</span>
-          </div>
-          <div class="skill-tag glass" data-category="ops">
-            <span class="skill-name">Git & GitHub</span>
-          </div>
-          <div class="skill-tag glass" data-category="ops">
-            <span class="skill-name">CI/CD Workflows</span>
-          </div>
-        </div>
+      <div class="hud-group">
+        <button class="hud-btn active" id="hud-lamp-btn" title="Toggle Brass Lamp">💡 Lamp: ON</button>
+        <button class="hud-btn" id="hud-zoom-btn" title="Zoom into Monitor">⤢ Monitor OS</button>
+        <button class="hud-btn" id="hud-sound-btn" title="Ambient Rain & Switch Audio">🔇 Audio</button>
+        <a class="hud-link" href="https://github.com/aditya-dev06" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
-    </section>
+    </footer>
 
-    <!-- Contact Section -->
-    <section class="section container" id="contact">
-      <div class="contact-box glass">
-        <h2 class="section-title text-center">Let's Build Something Together</h2>
-        <p class="contact-desc">
-          I'm currently seeking internships, collaborative research opportunities, and open-source partnerships. Connect with me directly!
-        </p>
-        <div class="contact-methods">
-          <a href="mailto:adityaorinal@gmail.com" class="contact-btn email-btn">
-            <span class="icon">📧</span>
-            <span class="btn-text">adityaorinal@gmail.com</span>
-            <span class="action-tag">Copy Email</span>
-          </a>
-          <a href="https://www.linkedin.com/in/aditya-prakash-36792a375" target="_blank" rel="noopener noreferrer" class="contact-btn linkedin-btn">
-            <span class="icon">💼</span>
-            <span class="btn-text">LinkedIn Profile</span>
-            <span class="action-tag">Visit</span>
-          </a>
+    <!-- Real Book Cover Inspector Modal -->
+    <div class="modal-backdrop hidden" id="book-modal" role="dialog" aria-modal="true" aria-labelledby="bm-title">
+      <div class="book-modal-card">
+        <button class="modal-close" id="book-modal-close" type="button" aria-label="Close">✕</button>
+        <div class="book-cover-art" id="bm-cover">
+          <div class="bm-badge" id="bm-badge">O'REILLY</div>
+          <div class="bm-cover-title" id="bm-cover-title">Book Title</div>
+          <div class="bm-cover-author" id="bm-cover-author">Author</div>
         </div>
-        <div class="copy-toast" id="toast">Email Copied to Clipboard!</div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container footer-content">
-      <p>&copy; 2026 Aditya Prakash. All rights reserved.</p>
-      <div class="footer-links">
-        <a href="https://github.com/aditya-dev06" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/aditya-prakash-36792a375" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <div class="book-modal-body">
+          <div class="bm-kicker" id="bm-topic">STUDY SHELF</div>
+          <h2 id="bm-title">Book Title</h2>
+          <p class="bm-author" id="bm-author-line"></p>
+          <p class="bm-notes" id="bm-notes"></p>
+        </div>
       </div>
     </div>
-  </footer>
+  </div>
 
   <script src="app.js"></script>
 </body>
